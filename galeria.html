@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLADE — Galería Visual</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body class="page-galeria">
+
+  <div class="blood-overlay"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- NAV -->
+  <nav class="main-nav">
+    <div class="nav-logo">
+      <a href="index.html"><span class="logo-b">B</span><span class="logo-lade">LADE</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">INICIO</a></li>
+      <li><a href="historia.html">HISTORIA</a></li>
+      <li><a href="galeria.html" class="active">GALERÍA</a></li>
+    </ul>
+    <div class="nav-tag">EST. 1973</div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero-content">
+      <p class="hero-eyebrow">ARCHIVO VISUAL</p>
+      <h1 class="page-title">GALERÍA<br/><span class="accent">DEL CAZADOR</span></h1>
+      <p class="page-subtitle">Comics, películas y arte del Vampiro más letal de Marvel</p>
+    </div>
+    <div class="red-line-decoration"></div>
+  </header>
+
+  <!-- FILTER TABS -->
+  <section class="gallery-controls">
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">TODO</button>
+      <button class="filter-btn" data-filter="comics">COMICS</button>
+      <button class="filter-btn" data-filter="peliculas">PELÍCULAS</button>
+      <button class="filter-btn" data-filter="arte">ARTE</button>
+    </div>
+  </section>
+
+  <!-- MAIN GALLERY -->
+  <section class="gallery-section">
+    <div class="gallery-masonry" id="galleryGrid">
+
+      <!-- COMICS -->
+      <div class="gallery-item tall" data-category="comics">
+        <img src="img/primera.png" alt="Tomb of Dracula" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Tomb of Dracula #10</h3>
+          <p>Primera aparición de Blade — 1973</p>
+        </div>
+      </div>
+
+      <div class="gallery-item tall" data-category="comics">
+        <img src="img/hunter.jpg" alt="Blade Vampire Hunter" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Blade: Vampire Hunter</h3>
+          <p>Serie limitada — 1994</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="comics">
+        <img src="img/clean.jpg" alt="Blade Vol 3" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Blade Vol. 3 #12</h3>
+          <p>Portada de Marc Silvestri — 2007</p>
+        </div>
+      </div>
+      <div class="gallery-item" data-category="comics">
+        <img src="img/vampnation.png" alt="Blade Vampire Nation" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Blade Vampire Nation Tomb of Dracula</h3>
+          <p>Portada de Marc Wolfmann— 2010</p>
+        </div>
+      </div>
+
+      <div class="gallery-item wide" data-category="peliculas">
+        <img src="img/bladeheader.png" alt="Blade Character" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">PERSONAJE</span>
+          <h3>Eric Brooks — Blade</h3>
+          <p>Arte oficial del personaje</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="comics">
+        <img src="img/vol2.png" alt="Blade Vol 2" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Blade Vol. 2 #1</h3>
+          <p>Reinicio de la serie — 1998</p>
+        </div>
+      </div>
+
+      <div class="gallery-item tall" data-category="arte">
+        <img src="img/bladevswolve.jpg" alt="Blade Art" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">ARTE</span>
+          <h3>Blade — El Vampiro</h3>
+          <p>Ilustración oficial Marvel</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="comics">
+        <img src="https://upload.wikimedia.org/wikipedia/en/3/3e/BladeVol1No1.jpg" alt="Blade Comics" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">COMICS</span>
+          <h3>Era Clásica</h3>
+          <p>Los inicios del Cazador — 1970s</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="arte">
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/8f/BladeVampireHunter1.jpg" alt="Blade Art 2" />
+        <div class="gallery-overlay">
+          <span class="gallery-tag">ARTE</span>
+          <h3>Cazador de Vampiros</h3>
+          <p>Arte de cubierta oficial</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMIC TIMELINE -->
+  <section class="comic-timeline-section">
+    <div class="section-header">
+      <div class="section-tag">PUBLICACIONES</div>
+      <h2 class="section-title">HISTORIA EN<br/><span class="accent">COMICS</span></h2>
+    </div>
+    <div class="comic-timeline">
+      <div class="comic-entry">
+        <div class="comic-year">1973</div>
+        <div class="comic-details">
+          <h3>Tomb of Dracula #10</h3>
+          <p>Primera aparición de Blade. Creado por Marv Wolfman y Gene Colan. Aparece como aliado del grupo cazador de vampiros.</p>
+          <span class="comic-creator">Wolfman & Colan</span>
+        </div>
+      </div>
+      <div class="comic-entry">
+        <div class="comic-year">1992</div>
+        <div class="comic-details">
+          <h3>Blade: The Vampire Hunter</h3>
+          <p>Primera miniserie protagonizada exclusivamente por Blade. Establece muchos de los elementos clásicos del personaje.</p>
+          <span class="comic-creator">Terry Kavanagh & Richard Pace</span>
+        </div>
+      </div>
+      <div class="comic-entry">
+        <div class="comic-year">1994</div>
+        <div class="comic-details">
+          <h3>Blade: Vampire Hunter (vol. 1)</h3>
+          <p>Serie de 10 números que redefinió al personaje y lo preparó para su debut cinematográfico.</p>
+          <span class="comic-creator">Ian Edginton & Charlie Adlard</span>
+        </div>
+      </div>
+      <div class="comic-entry">
+        <div class="comic-year">1998</div>
+        <div class="comic-details">
+          <h3>Blade (vol. 2)</h3>
+          <p>Serie lanzada junto con la película. Expandió el universo del personaje e introdujo nuevos aliados y enemigos.</p>
+          <span class="comic-creator">Don McGregor & Brian Hagen</span>
+        </div>
+      </div>
+      <div class="comic-entry">
+        <div class="comic-year">2006</div>
+        <div class="comic-details">
+          <h3>Blade (vol. 3)</h3>
+          <p>Serie de 12 números que integra a Blade en el Universo Marvel moderno. Aparecen Spider-Man y otros héroes.</p>
+          <span class="comic-creator">Marc Guggenheim & Howard Chaykin</span>
+        </div>
+      </div>
+      <div class="comic-entry">
+        <div class="comic-year">2023</div>
+        <div class="comic-details">
+          <h3>Blade (vol. 4)</h3>
+          <p>La serie más reciente que expande la mitología del personaje e introduce a su hija Brielle Brooks como cazadora.</p>
+          <span class="comic-creator">Bryan Hill & Elena Casagrande</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO GALLERY -->
+  <section class="video-section">
+    <div class="section-header">
+      <div class="section-tag">ARCHIVO EN VIDEO</div>
+      <h2 class="section-title">BLADE<br/><span class="accent">EN MOVIMIENTO</span></h2>
+    </div>
+    <div class="video-grid">
+      <div class="video-card main-video">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/kTpqIJDCFqQ" 
+            title="Blade 1998 Trailer"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">1998</span>
+          <h3>Blade — Película Original</h3>
+          <p>Wesley Snipes como el cazador de vampiros más icónico del cine</p>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/Y7s_kEGxGaE" 
+            title="Blade II"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">2002</span>
+          <h3>Blade II</h3>
+          <p>La visión oscura de Guillermo del Toro</p>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/tFCPLcmHqRc" 
+            title="Blade Trinity"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">2004</span>
+          <h3>Blade: Trinity</h3>
+          <p>El enfrentamiento final con Drácula</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS TICKER -->
+  <div class="facts-ticker">
+    <div class="ticker-label">DATOS DEL ARCHIVO</div>
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <span>Primera aparición: Tomb of Dracula #10 (julio 1973)</span>
+        <span>◆</span>
+        <span>Creado por Marv Wolfman y Gene Colan</span>
+        <span>◆</span>
+        <span>Dhampiro: mitad humano, mitad vampiro</span>
+        <span>◆</span>
+        <span>Interpretado por Wesley Snipes en tres películas</span>
+        <span>◆</span>
+        <span>Miembro de Los Vengadores</span>
+        <span>◆</span>
+        <span>Alias: El Cazador del Día</span>
+        <span>◆</span>
+        <span>Hija: Brielle Brooks, también cazadora</span>
+        <span>◆</span>
+        <span>MCU: Mahershala Ali fue elegido para el reboot</span>
+        <span>◆</span>
+      </div>
+      <div class="ticker-content" aria-hidden="true">
+        <span>Primera aparición: Tomb of Dracula #10 (julio 1973)</span>
+        <span>◆</span>
+        <span>Creado por Marv Wolfman y Gene Colan</span>
+        <span>◆</span>
+        <span>Dhampiro: mitad humano, mitad vampiro</span>
+        <span>◆</span>
+        <span>Interpretado por Wesley Snipes en tres películas</span>
+        <span>◆</span>
+        <span>Miembro de Los Vengadores</span>
+        <span>◆</span>
+        <span>Alias: El Cazador del Día</span>
+        <span>◆</span>
+        <span>Hija: Brielle Brooks, también cazadora</span>
+        <span>◆</span>
+        <span>MCU: Mahershala Ali fue elegido para el reboot</span>
+        <span>◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-logo">BLADE</div>
+    <div class="footer-nav">
+      <a href="index.html">INICIO</a>
+      <span>·</span>
+      <a href="historia.html">HISTORIA</a>
+      <span>·</span>
+      <a href="galeria.html">GALERÍA</a>
+    </div>
+    <p class="footer-copy">© Marvel Comics · Eric Brooks "Blade" · Creado por Marv Wolfman & Gene Colan · 1973</p>
+    <p class="footer-disclaimer">Sitio de fans no oficial. Todos los derechos pertenecen a Marvel Entertainment.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
